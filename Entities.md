@@ -1,4 +1,4 @@
-<h3><b>Chickens</b></h4>
+<h3><b>Chickens</b></h3>
 <b>Stormy Chicken</b><br />
 <b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
 <b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains, Gravelly Mountains, Taiga and variants.<br />

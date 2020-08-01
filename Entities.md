@@ -1,1 +1,129 @@
-<h2>Entities</h2>
+<h3><b>Entities</b></h4>
+
+<h4><b>Chickens</b></h4>
+<b>Stormy Chicken</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains, Gravelly Mountains, Taiga and variants.<br />
+<br />
+<b>Midnight Chicken</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Forest, Dark Forest, Jungle, Birch Forest and variants.<br />
+<br />
+<b>Amber Chicken</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Desert, Savanna and variants<br />
+<br />
+<b>Cluckshroom</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar to chicken, they prefer dark places and place a red mushroom while walking. On death they have a chance to drop a red mushroom<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Mushroom Fields and variants.
+<h5><b>Cows</b></h5>
+<b>Ashen Cow</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal cow<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Mountains, Gravelly Mountains and variants.<br />
+<br />
+<b>Moobloom</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar to cow, they place Dandelion while walking. Can be sheared to obtain 5 Dandelions. Sheared Moblooms convert to normal Cow.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Flower Forest<br />
+<br />
+<b>Sunset Cow</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal cow<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Savanna and variants<br />
+<br />
+<b>Wooly Cow</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar to cow, this mob can be sheared to obtain Brown Wool. Shearing work same as sheep and need to eat grass for the wool to grow again<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Taiga and variants<br />
+<br />
+<b>Albino Cow</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>:  Same AI behavior as normal cow 
+<h5><b>Pigs</b></h5>
+<b>Spotted Pig</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal pig<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Swamp and variants<br />
+<br />
+<b>Pink Footed Pig</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal pig<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains and variants.<br />
+<br />
+<b>Piebald Pig</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal pig<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Forest, Birch Forest, Mountains, Taiga, Savanna and variants.<br />
+<br />
+<b>Pale Pig</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal pig<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Snowy Tundra, Snowy Taiga and variants.<br />
+<br />
+<b>Muddy Pig<br />
+</b>&nbsp;&nbsp;&nbsp;&nbsp;<b>AI</b>: Similar to pig, it look for mud if is in dry state.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<b>Default Biomes</b>: Plains, Mountains, River and variants<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<b>Extra</b>: Have dried and muddy state.
+<h5><b>Sheeps</b></h5>
+<b>Rocky Sheep</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal sheep. Have no variant colors. Can be sheared for Grey Wool.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains, Gravelly Mountains and variants.<br />
+<br />
+<b>Flecked Sheep</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal sheep. Have no variant colors. Can be sheared for Brown Wool.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains, Taiga, Gravelly Mountains, Forest and variants.<br />
+<br />
+<b>Inky Sheep</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal sheep. Have no variant colors. Can be sheared for Black Wool.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains, Taiga, Gravelly Mountains, Birch Forest, Dark Forest and variants.<br />
+<br />
+<b>Horned Sheep</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar AI as normal sheep. If hurted the entity attack the player. Can be sheared and have multiple colors. If killed when have wool it drop an Horn.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains, Gravelly Mountains and variants.<br />
+<br />
+<b>Rainbow Sheep</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI:</b> Same AI behavior as normal sheep. Have no variant colors. Can be sheared for Rainbow Wool.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes:</b> Plains, Forest and variants.<b><br />
+<br />
+</b>
+<h5><b>Rabbits</b></h5>
+<b>Vested Rabbit</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI as normal rabbit<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains.<br />
+<br />
+<b>Harelequin Rabbit </b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI as normal rabbit<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains.<br />
+<br />
+<b>Mud Foot Rabbit  </b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI as normal rabbit<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains.<br />
+<br />
+<b>Jumbo Rabbit</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI as normal rabbit... but bigger.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains.
+<h5><b>Golems</b></h5>
+<b>Furnace Golem</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar AI as Iron Golem. When attack the texture change and can set ground on fire. Don't attack Tropical Slime<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Desert and variants.&nbsp;<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Extra</b>: Can be built like Iron Golem, use a Blast Furnace for the central block instead of Iron Block.<br />
+<br />
+<b>Melon Golem</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar AI as Snow Golem. It shoot melon seeds instead of snowballs.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains.&nbsp;<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Extra</b>: Can be built like Snow Golem, use a Carved Melon or Melon Lantern for the head.
+<h5><b>Slimes</b></h5>
+<b>Tropical Slime </b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Neutral mob. Don'attack the player if not hurted.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Beach<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Notes</b>: This entity have an animated texture
+<h5><b>Squids</b></h5>
+<b>Glow Squid</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal squid<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Ocean and variants<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Notes</b>: Has glowing layer
+<h5><b>Wolf</b></h5>
+<b>Skeleton Wolf</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Aggressive mob. Behavior similar to skeletons. Use melee attack instead of ranged. Burn under the sunlight, look for shelter if under the sunlight, drop 2 bones on death.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Damage</b>: 4<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Forest, Taiga and variants
+<h5><b>Spiders</b></h5>
+<b>Bone Spider</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Aggressive mob. Shoot Bone Shards at player.&nbsp;<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Badlands.
+<h5><b>Llamas</b></h5>
+<b>Jolly Llama</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI:</b>Similar to Llama. It cannot have a chest or a carpet.<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes:</b> Snowy Tundra, Snowy Taiga, Snowy Beach and variants

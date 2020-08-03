@@ -1,19 +1,9 @@
 
 
 <h3><b>Chickens</b></h3>
-
-<table>
-<tbody>
-  <tr>
-    <td></td>
-    <td>Stormy Chicken</td>
-  </tr>
-  <tr>
-    <td><b>Biome</b></td>
-    <td>Plains, Mountains, Gravelly Mountains, Taiga and variants</td>
-  </tr>
-</tbody>
-</table>
+<b>Stormy Chicken</b><br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains, Gravelly Mountains, Taiga and variants.<br />
 <br />
 <b>Midnight Chicken</b><br />
 <b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />

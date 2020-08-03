@@ -35,6 +35,10 @@ The following config will set the Pink Footed Pig on any biome marked as PLAINS 
 		...
 ```
 
+##### Builtin values
+
+`HOT` `COLD` `SPARSE` `DENSE` `WET` `DRY` `SAVANNA` `CONIFEROUS` `JUNGLE` `SPOOKY` `DEAD` `LUSH` `MUSHROOM` `MAGICAL` `RARE` `PLATEAU` `MODIFIED` `OCEAN` `RIVER` `WATER` `MESA` `FOREST` `PLAINS` `MOUNTAIN` `HILLS` `SWAMP` `SANDY` `SNOWY` `WASTELAND` `BEACH` `VOID` `OVERWORLD` `NETHER` `END`
+
 ***
 
 ### Fabric
@@ -72,6 +76,10 @@ The following config will set the Pink Footed Pig on any biome marked as PLAINS.
     ]
   },
 ```
+
+##### Builtin values
+
+`taiga` `extreme_hills` `jungle` `mesa` `plains` `savanna` `icy` `the_end` `beach` `forest` `ocean` `desert` `river` `swamp` `mushroom` `nether` 
 
 ## Blacklist a biome 
 

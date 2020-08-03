@@ -43,6 +43,8 @@ The following config will set the Pink Footed Pig on any biome marked as PLAINS 
 
 ### Fabric
 
+In the Fabric version of the mod, you can set the spawn biome of any creature by modifying the file `earthtojavamobs.json` in the _config_ folder. Any entity object have a field called spawnBiomes that accept a list of strings. Those strings can be a Biome Identifier or a Biome Category. Both kind of entries can be used together.
+
 #### Biome Identifier
 Is a string identifying a registered biome. For vanilla biomes it is in the form of `minecraft:name_of_the_biome`.
 

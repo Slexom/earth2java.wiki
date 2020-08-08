@@ -1,4 +1,9 @@
 <h1>WORK IN PROGRESS...</h1>
+<style> 
+table td:nth-of-type(2) {
+    width: 128px;
+} 
+</style>
 
 <h3><b>Chickens</b></h3>
 <b>Amber Chicken</b>
@@ -46,7 +51,7 @@
 <table>
 <tr>
 <td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/albino_cow.png"/></td>
-<td style="width: 128px;"></td>
+<td></td>
 </tr>
 <tr>
 <td><b>Biomes</b></td>

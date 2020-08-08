@@ -1,16 +1,7 @@
-
+<h1>WORK IN PROGRESS...</h1>
 
 <h3><b>Chickens</b></h3>
-<b>Stormy Chicken</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains, Gravelly Mountains, Taiga and variants.<br />
-<br />
-<b>Midnight Chicken</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Forest, Dark Forest, Jungle, Birch Forest and variants.<br />
-<br />
-<b>Amber Chicken</b><br />
-
+<b>Amber Chicken</b>
 <table>
 <tr>
 <td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/amber_chicken.png" alt="Amber Chicken"/></td>
@@ -21,11 +12,43 @@
 <td> Desert, Savanna and variants</td>
 </tr>
 </table>
-
-<br />
-<b>Cluckshroom</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar to chicken, they prefer dark places and place a red mushroom while walking. On death they have a chance to drop a red mushroom<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Mushroom Fields and variants.
+<b>Midnight Chicken</b>
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/midnight_chicken.png" alt="Midnight Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Forest, Dark Forest, Jungle, Birch Forest and variants</td>
+</tr>
+</table>
+<b>Stormy Chicken</b>
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/stormy_chicken.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Plains, Mountains, Gravelly Mountains, Taiga and variants</td>
+</tr>
+</table>
+<b>Cluckshroom</b>
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/cluckshroom.png" alt="Cluckshroom"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Mushroom Fields and variants</td>
+</tr>
+<tr>
+<td><b>Behavior</b></td>
+<td>Similar to chicken, they prefer dark places and place a red mushroom while walking. On death they have a chance to drop a red mushroom</td>
+</tr>
+</table>
 <h3><b>Cows</b></h3>
 <b>Ashen Cow</b><br />
 <b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal cow<br />

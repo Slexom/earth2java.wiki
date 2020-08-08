@@ -10,9 +10,18 @@
 <b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Forest, Dark Forest, Jungle, Birch Forest and variants.<br />
 <br />
 <b>Amber Chicken</b><br />
- <img src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/amber_chicken.png" alt="Amber Chicken"/>
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Desert, Savanna and variants<br />
+
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/amber_chicken.png" alt="Amber Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td> Desert, Savanna and variants</td>
+</tr>
+</table>
+
 <br />
 <b>Cluckshroom</b><br />
 <b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar to chicken, they prefer dark places and place a red mushroom while walking. On death they have a chance to drop a red mushroom<br />

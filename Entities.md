@@ -10,7 +10,7 @@
 <b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Forest, Dark Forest, Jungle, Birch Forest and variants.<br />
 <br />
 <b>Amber Chicken</b><br />
-![Amber Chicken](https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/amber_chicken.png)
+ ![Amber Chicken](https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/amber_chicken.png)
 
 <b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal chicken<br />
 <b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Desert, Savanna and variants<br />

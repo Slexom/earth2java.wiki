@@ -1,9 +1,5 @@
 <h1>WORK IN PROGRESS...</h1>
-<style> 
-table td:nth-of-type(2) {
-    width: 128px;
-} 
-</style>
+ 
 
 <h3><b>Chickens</b></h3>
 <b>Amber Chicken</b>

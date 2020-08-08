@@ -5,7 +5,7 @@
 <b>Amber Chicken</b>
 <table>
 <tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/amber_chicken.png" alt="Amber Chicken"/></td>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/amber_chicken.png" alt="Amber Chicken"/></td>
 <td></td>
 </tr>
 <tr>
@@ -16,7 +16,7 @@
 <b>Midnight Chicken</b>
 <table>
 <tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/midnight_chicken.png" alt="Midnight Chicken"/></td>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/midnight_chicken.png" alt="Midnight Chicken"/></td>
 <td></td>
 </tr>
 <tr>
@@ -28,7 +28,7 @@
 <b>Cluckshroom</b>
 <table>
 <tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/cluckshroom.png" alt="Cluckshroom"/></td>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/cluckshroom.png" alt="Cluckshroom"/></td>
 <td></td>
 </tr>
 <tr>
@@ -40,13 +40,11 @@
 <td>Similar to chicken, they prefer dark places and place a red mushroom while walking. On death they have a chance to drop a red mushroom</td>
 </tr>
 </table>
-
-
 <h3><b>Cows</b></h3>
 <b>Albino Cow</b> 
 <table>
 <tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/albino_cow.png"/></td>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/albino_cow.png"/></td>
 <td></td>
 </tr>
 <tr>
@@ -57,7 +55,7 @@
 <b>Ashen Cow</b>
 <table>
 <tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/ashen_cow.png" alt="Stormy Chicken"/></td>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/ashen_cow.png" alt="Stormy Chicken"/></td>
 <td></td>
 </tr>
 <tr>
@@ -68,7 +66,7 @@
 <b>Sunset Cow</b>
 <table>
 <tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/sunset_cow.png" alt="Stormy Chicken"/></td>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/sunset_cow.png" alt="Stormy Chicken"/></td>
 <td></td>
 </tr>
 <tr>
@@ -79,7 +77,7 @@
 <b>Wooly Cow</b>
 <table>
 <tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/wooly_cow.png" alt="Stormy Chicken"/></td>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/wooly_cow.png" alt="Stormy Chicken"/></td>
 <td></td>
 </tr>
 <tr>
@@ -94,7 +92,7 @@
 <b>Moobloom</b>
 <table>
 <tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/moobloom.png" alt="Stormy Chicken"/></td>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/moobloom.png" alt="Stormy Chicken"/></td>
 <td></td>
 </tr>
 <tr>
@@ -111,26 +109,65 @@
 
 
 <h3><b>Pigs</b></h3>
-<b>Spotted Pig</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal pig<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Swamp and variants<br />
-<br />
-<b>Pink Footed Pig</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal pig<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Mountains and variants.<br />
-<br />
+<b>Spotted Pig</b>
+<table>
+<tr>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/spotted_pig.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Swamp and variants</td>
+</tr>
+</table>
+<b>Pink Footed Pig</b>
+<table>
+<tr>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/pink_footed_pig.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Plains, Mountains and variants</td>
+</tr>
+</table>
 <b>Piebald Pig</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal pig<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Plains, Forest, Birch Forest, Mountains, Taiga, Savanna and variants.<br />
-<br />
-<b>Pale Pig</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal pig<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Snowy Tundra, Snowy Taiga and variants.<br />
-<br />
-<b>Muddy Pig<br />
-</b>&nbsp;&nbsp;&nbsp;&nbsp;<b>AI</b>: Similar to pig, it look for mud if is in dry state.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<b>Default Biomes</b>: Plains, Mountains, River and variants<br />
-&nbsp;&nbsp;&nbsp;&nbsp;<b>Extra</b>: Have dried and muddy state.
+<table>
+<tr>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/piebald_pig.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Plains, Forest, Birch Forest, Mountains, Taiga, Savanna and variants</td>
+</tr>
+</table> 
+<b>Pale Pig</b>
+<table>
+<tr>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/pale_pig.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Snowy Tundra, Snowy Taiga and variants</td>
+</tr>
+</table> 
+<b>Muddy Pig</b>
+<table>
+<tr>
+<td><img width="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/muddy_pig.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Plains, Mountains, River and variants</td>
+</tr>
+<tr>
+<td><b>Behavior</b></td>
+<td>Similar to pig, it look for mud if is in dry state</td>
+</tr>
+</table>
 
 
 

@@ -24,16 +24,6 @@
 </tr>
 </table>
 <b>Stormy Chicken</b>
-<table>
-<tr>
-<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/stormy_chicken.png" alt="Stormy Chicken"/></td>
-<td></td>
-</tr>
-<tr>
-<td><b>Biomes</b></td>
-<td>Plains, Mountains, Gravelly Mountains, Taiga and variants</td>
-</tr>
-</table>
 <b>Cluckshroom</b>
 <table>
 <tr>
@@ -51,30 +41,70 @@
 </table>
 
 
----
----
----
-
 <h3><b>Cows</b></h3>
-<b>Ashen Cow</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal cow<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Mountains, Gravelly Mountains and variants.<br />
-<br />
-<b>Sunset Cow</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Same AI behavior as normal cow<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Savanna and variants<br />
-<br />
-<b>Wooly Cow</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar to cow, this mob can be sheared to obtain Brown Wool. Shearing work same as sheep and need to eat grass for the wool to grow again<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Taiga and variants<br />
-<br />
-<b>Albino Cow</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>:  Same AI behavior as normal cow 
-<b>Moobloom</b><br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;AI</b>: Similar to cow, they place Dandelion while walking. Can be sheared to obtain 5 Dandelions. Sheared Moblooms convert to normal Cow.<br />
-<b>&nbsp;&nbsp;&nbsp;&nbsp;Default Biomes</b>: Flower Forest<br />
-<br />
-
+<b>Albino Cow</b> 
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/albino_cow.png"/></td>
+<td style="width: 128px;"></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Plains</td>
+</tr>
+</table> 
+<b>Ashen Cow</b>
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/ashen_cow.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Mountains, Gravelly Mountains and variants</td>
+</tr>
+</table>  
+<b>Sunset Cow</b>
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/sunset_cow.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Savanna and variants</td>
+</tr>
+</table>
+<b>Wooly Cow</b>
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/wooly_cow.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Taiga and variant</td>
+</tr>
+<tr>
+<td><b>Behavior</b></td>
+<td> Similar to cow, this mob can be sheared to obtain Brown Wool. Shearing work same as sheep and need to eat grass for the wool to grow again</td>
+</tr>
+</table> 
+<b>Moobloom</b>
+<table>
+<tr>
+<td><img width="64" height="64" src="https://raw.githubusercontent.com/wiki/Slexom/earth2java/assets/moobloom.png" alt="Stormy Chicken"/></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Biomes</b></td>
+<td>Flower Forest</td>
+</tr>
+<tr>
+<td><b>Behavior</b></td>
+<td>Similar to cow, they place Dandelion while walking. Can be sheared to obtain 5 Dandelions. Sheared Moblooms convert to normal Cow.</td>
+</tr>
+</table> 
 
 
 
